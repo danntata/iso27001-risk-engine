@@ -1,0 +1,21 @@
+Ref,Asset,Department,Threat,Category,Vulnerability,Owner,L,I,Inherent,Inherent level,Controls,Res. L,Res. I,Residual,Residual level,Reduction %,Within appetite,Treatment
+R-001,Core payments database,IT Operations,Ransomware attack,Ransomware / Malware,Flat network between office and prod,Head of Platform,4,5,20,Critical,"8.7, 8.13, 8.16, 8.22",3,4,12,High,40.0,False,Mitigate
+R-002,Core payments database,IT Operations,Data exfiltration,Data Loss / Leakage,No DLP on database egress,Head of Platform,3,5,15,High,"8.12, 8.15, 8.24",2,4,8,Medium,46.7,True,Mitigate
+R-003,Customer onboarding portal,Engineering,Credential stuffing,Unauthorized Access,No MFA for customer logins,Engineering Manager,5,4,20,Critical,"5.17, 8.5, 8.16",3,4,12,High,40.0,False,Mitigate
+R-004,Customer onboarding portal,Engineering,Exploitation of unpatched CVE,Vulnerability Exploitation,Monthly patch cycle for internet-facing app,Engineering Manager,4,5,20,Critical,"8.8, 8.25, 8.28, 8.29",2,4,8,Medium,60.0,True,Mitigate
+R-005,Payroll system,HR,SaaS provider breach,Supplier / Third-Party Failure,Supplier SOC 2 report not reviewed,HR Director,2,4,8,Medium,"5.19, 5.20, 5.22",1,4,4,Low,50.0,True,Transfer
+R-006,General ledger,Finance,Malicious insider,Insider Threat,Same user can create and approve journals,Financial Controller,3,4,12,High,"5.3, 8.2, 8.15",2,3,6,Medium,50.0,True,Mitigate
+R-007,Employee laptops,IT Operations,Spear phishing,Phishing / Social Engineering,Local admin rights on laptops,IT Service Manager,4,3,12,High,"6.3, 8.1, 8.7, 8.23",2,3,6,Medium,50.0,True,Mitigate
+R-008,Source code repositories,Engineering,Malicious insider,Insider Threat,Broad write access to main branches,CTO,2,4,8,Medium,"8.2, 8.4, 8.32",1,4,4,Low,50.0,True,Mitigate
+R-009,Source code repositories,Engineering,Data exfiltration,Data Loss / Leakage,Secrets occasionally committed to repos,CTO,3,4,12,High,"8.4, 8.12, 8.28",2,4,8,Medium,33.3,True,Mitigate
+R-010,Customer support CRM,Customer Service,Data exfiltration,Data Loss / Leakage,Bulk export available to all agents,Support Lead,3,4,12,High,"8.3, 8.11, 8.12",2,4,8,Medium,33.3,True,Mitigate
+R-011,Cloud production account,IT Operations,Cloud region outage,Service Outage / Disruption,Single-region deployment,Head of Platform,2,5,10,High,"5.30, 8.13, 8.14",2,4,8,Medium,20.0,True,Mitigate
+R-012,Cloud production account,IT Operations,Credential stuffing,Unauthorized Access,Long-lived access keys in CI,Head of Platform,3,5,15,High,"5.17, 5.23, 8.2, 8.5",1,5,5,Medium,66.7,True,Mitigate
+R-013,Backup storage,IT Operations,Ransomware attack,Ransomware / Malware,Backups reachable from domain admin accounts,IT Service Manager,3,5,15,High,"5.30, 8.2, 8.13",2,4,8,Medium,46.7,True,Mitigate
+R-014,Contract repository,Legal,Data exfiltration,Data Loss / Leakage,Shared links without expiry,General Counsel,2,3,6,Medium,"5.12, 5.14",1,3,3,Low,50.0,True,Accept
+R-015,Head office,IT Operations,Office fire or flood,Physical / Environmental,Comms room below ground level,Facilities Manager,2,3,6,Medium,"7.5, 7.11, 8.14",1,3,3,Low,50.0,True,Mitigate
+R-016,Finance team,Finance,Business email compromise,Fraud,Payment changes approved by email,CFO,4,5,20,Critical,"5.3, 5.14, 6.3, 8.23",2,5,10,High,50.0,False,Mitigate
+R-017,Card processing API,Engineering,Exploitation of unpatched CVE,Vulnerability Exploitation,Third-party library drift,Engineering Manager,3,5,15,High,"5.7, 8.8, 8.9, 8.29",2,4,8,Medium,46.7,True,Mitigate
+R-018,Card processing API,Engineering,Credential stuffing,Unauthorized Access,API keys without rotation,Engineering Manager,3,4,12,High,"5.17, 8.5, 8.15",1,3,3,Low,75.0,True,Mitigate
+R-019,HR case files,HR,GDPR breach of special category data,Regulatory Non-Compliance,Case files stored on shared drive,HR Director,3,5,15,High,"5.12, 5.34, 8.3, 8.10",1,5,5,Medium,66.7,True,Mitigate
+R-020,HR case files,HR,Malicious insider,Insider Threat,No access review for HR share,HR Director,2,4,8,Medium,"5.18, 6.4, 8.15",1,3,3,Low,62.5,True,Mitigate

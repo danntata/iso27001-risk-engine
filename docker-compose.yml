@@ -1,0 +1,9 @@
+services:
+  risk-engine:
+    build: .
+    ports:
+      - "127.0.0.1:8501:8501"   # bind to localhost only
+    volumes:
+      - risk-data:/data
+volumes:
+  risk-data:
