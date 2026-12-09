@@ -5,6 +5,7 @@
 ![ISO 27005](https://img.shields.io/badge/method-ISO%2FIEC%2027005-1f4e79)
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue)
 ![Coverage](https://img.shields.io/badge/coverage-99%25-brightgreen)
+[![Live demo](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://iso27001-risk-engine.streamlit.app)
 
 A risk register and **Statement of Applicability (SoA) generator** for an
 ISO/IEC 27001:2022 ISMS. It scores risks on an ISO 27005 5×5 matrix,
@@ -17,6 +18,8 @@ look for.
 > frameworks professionally in a regulated financial-services environment.
 > This is an independent lab build. The demo organisation, *Meridian Pay Ltd*,
 > is fictional, and no employer data is included.
+
+**▶ Live demo:** https://iso27001-risk-engine.streamlit.app (fictional demo data; the free tier sleeps when idle, so the first load can take about 30 seconds)
 
 ![Dashboard](evidence/screenshots/01-dashboard.png)
 
